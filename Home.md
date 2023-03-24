@@ -22,6 +22,7 @@ $ git config --global core.editor emacs
 
 
 3- Crie uma pasta com o nome gestaoPessoal no seu disco local.
+
     -Abra sua pasta no vs.
 
 
