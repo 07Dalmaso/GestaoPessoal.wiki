@@ -8,10 +8,10 @@ Segunda parte
 
 Segunda parte:
 
-   1-git status (verifica todos os arquivos que foram modificados)
+    1-git status (verifica todos os arquivos que foram modificados)
 
-   2- git add *
+    2- git add *
 
-   3- git commit -m "Comentário sobre as alterações,pre salvamento"
+    3- git commit -m "Comentário sobre as alterações,pre salvamento"
 
-   4- git push origin feature/nome-da-branch("enviar para o GitHub)
+    4- git push origin feature/nome-da-branch("enviar para o GitHub)
