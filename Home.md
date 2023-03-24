@@ -19,8 +19,12 @@ Seu Editor
 Agora que a sua identidade está configurada, você pode escolher o editor de texto padrão que será chamado quando Git precisar que você entre uma mensagem. Se não for configurado, o Git usará o editor padrão, que normalmente é o Vim. Se você quiser usar um editor de texto diferente, como o Emacs, você pode fazer o seguinte:
 
 $ git config --global core.editor emacs
+
+
 3- Crie uma pasta com o nome gestaoPessoal no seu disco local.
     -Abra sua pasta no vs.
+
+
 
 4- Após baixar o git e abrir a psata no vs Code, faça a clonagem da master(default).
 
