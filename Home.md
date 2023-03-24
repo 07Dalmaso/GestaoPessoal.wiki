@@ -13,11 +13,16 @@ Reiterando, você precisará fazer isso somente uma vez se tiver usado a opção
 
 Muitas ferramentas GUI o ajudarão com isso quando forem usadas pela primeira vez.
 
+
+
 3- Após baixar o git, faç
 
 Seu Editor
 Agora que a sua identidade está configurada, você pode escolher o editor de texto padrão que será chamado quando Git precisar que você entre uma mensagem. Se não for configurado, o Git usará o editor padrão, que normalmente é o Vim. Se você quiser usar um editor de texto diferente, como o Emacs, você pode fazer o seguinte:
 
 $ git config --global core.editor emacs
+
+
+![image](https://user-images.githubusercontent.com/79981704/227517786-9a9f54df-8eee-4190-839d-1368bf670573.png)
 
 
