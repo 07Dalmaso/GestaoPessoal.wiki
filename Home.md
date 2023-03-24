@@ -9,6 +9,8 @@ A primeira coisa que você deve fazer ao instalar Git é configurar seu nome de 
 
      -$ git config --global user.name "Fulano de Tal"
 
+
+
      -$ git config --global user.email fulanodetal@exemplo.br
 
 Reiterando, você precisará fazer isso somente uma vez se tiver usado a opção --global, porque então o Git usará esta informação para qualquer coisa que você fizer naquele sistema. Se você quiser substituir essa informação com nome diferente para um projeto específico, você pode rodar o comando sem a opção --global dentro daquele projeto.
