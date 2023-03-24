@@ -1,10 +1,10 @@
 Segunda parte
 
-   1-git checkout master
+    1-git checkout master
 
-   2-git pull origin master
+    2-git pull origin master
 
-   3-git checkout -b feature/nome-da-branch
+    3-git checkout -b feature/nome-da-branch
 
 Segunda parte:
 
