@@ -27,3 +27,6 @@ Vá até o repositório [Vá até o repositório , e copie o caminho igual a ima
 ![image](https://user-images.githubusercontent.com/79981704/227517786-9a9f54df-8eee-4190-839d-1368bf670573.png)
 
 
+4- Depois de copiar a Path, no seu terminal use o comado git clone ....(insira o que copiou).
+
+
